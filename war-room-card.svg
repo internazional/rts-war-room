@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="490" viewBox="0 0 1000 490" font-family="Segoe UI, Inter, system-ui, -apple-system, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b101b"/>
+      <stop offset="100%" stop-color="#11192b"/>
+    </linearGradient>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1d4ed8" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#1e293b" stop-opacity="0.08"/>
+    </linearGradient>
+    <linearGradient id="amberGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0.25"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1000" height="490" rx="16" fill="url(#bg)" stroke="#243046" stroke-width="1.5"/>
+
+  <text x="32" y="38" fill="#fbbf24" font-size="12" font-weight="800" letter-spacing="2">PROJECT RTS // SUNBREAK × COURT OF TEARS</text>
+  <text x="32" y="64" fill="#f8fafc" font-size="22" font-weight="800">194 PRs Shipped · 9 Live Systems · PHASE 1</text>
+
+  <g transform="translate(612, 26)">
+    <rect x="0" y="0" width="136" height="28" rx="14" fill="#131926" stroke="#22c55e" stroke-width="1.2"/>
+    <circle cx="16" cy="14" r="4.5" fill="#22c55e"/>
+    <text x="28" y="18" fill="#f8fafc" font-size="11" font-weight="700">BUILD HEALTHY</text>
+
+    <rect x="146" y="0" width="210" height="28" rx="14" fill="#131926" stroke="#22c55e" stroke-width="1.2"/>
+    <text x="251" y="18" text-anchor="middle" fill="#f8fafc" font-size="11" font-weight="700">GDD LOCKED · AUTOPILOT</text>
+  </g>
+
+  <!-- Engine + Race 1 Team -->
+  <g transform="translate(32, 92)">
+    <rect width="456" height="148" rx="12" fill="url(#blueGrad)" stroke="#2563eb" stroke-width="1.3"/>
+    <text x="18" y="28" fill="#60a5fa" font-size="11" font-weight="800" letter-spacing="1.2">@INTERNAZIONAL · ENGINE + RACE 1 (SUNBREAK)</text>
+    <text x="18" y="54" fill="#f8fafc" font-size="18" font-weight="800">93 PRs Shipped · 0 Active</text>
+    <text x="18" y="82" fill="#94a3b8" font-size="12">Antigravity AI · Sim, Netcode, Balance &amp; Cyberpunk 3D</text>
+    <text x="18" y="114" fill="#cbd5e1" font-size="12" font-weight="600">Latest: PR #312 · Pathfinding &amp; unit movement audi</text>
+    <text x="18" y="134" fill="#93c5fd" font-size="11">Status: QUEUED</text>
+  </g>
+
+  <!-- Visuals + Race 2 Team -->
+  <g transform="translate(512, 92)">
+    <rect width="456" height="148" rx="12" fill="url(#amberGrad)" stroke="#d97706" stroke-width="1.3"/>
+    <text x="18" y="28" fill="#fbbf24" font-size="11" font-weight="800" letter-spacing="1.2">@SOUL-MANTO · WORLD + RACE 2 (COURT OF TEARS)</text>
+    <text x="18" y="54" fill="#f8fafc" font-size="18" font-weight="800">100 PRs Shipped · 0 Active</text>
+    <text x="18" y="82" fill="#94a3b8" font-size="12">Claude AI · Godot 4 Shaders, HUD &amp; Dark Fantasy 3D</text>
+    <text x="18" y="114" fill="#cbd5e1" font-size="12" font-weight="600">Latest: PR #309 · Unique prototype icons for every</text>
+    <text x="18" y="134" fill="#fcd34d" font-size="11">Status: QUEUED</text>
+  </g>
+
+  <text x="32" y="260" fill="#94a3b8" font-size="11" font-weight="800" letter-spacing="1.4">10-PHASE STUDIO ROADMAP  ·  42% OVERALL  ·  27/64 SPECS  ·  STEAM SPACEWAR 480</text>
+  
+    <g transform="translate(32, 270)">
+      <rect width="178" height="84" rx="10" fill="#131926" stroke="#263147" stroke-width="1"/>
+      <text x="12" y="21" fill="#94a3b8" font-size="10.5" font-weight="700" letter-spacing="0.7">PHASE 0</text>
+      <text x="166" y="21" text-anchor="end" fill="#22c55e" font-size="10" font-weight="800">DONE</text>
+      <text x="12" y="42" fill="#f8fafc" font-size="11" font-weight="700">Engine Core &amp; Lockstep</text>
+      <rect x="12" y="53" width="154" height="7" rx="3.5" fill="#1e293b"/>
+      <rect x="12" y="53" width="154" height="7" rx="3.5" fill="#22c55e"/>
+      <text x="12" y="74" fill="#94a3b8" font-size="10.5">4/4 done</text>
+      <text x="166" y="74" text-anchor="end" fill="#e2e8f0" font-size="10.5" font-weight="700">100%</text>
+    </g>
+    <g transform="translate(222, 270)">
+      <rect width="178" height="84" rx="10" fill="#131926" stroke="#263147" stroke-width="1"/>
+      <text x="12" y="21" fill="#94a3b8" font-size="10.5" font-weight="700" letter-spacing="0.7">PHASE 1</text>
+      <text x="166" y="21" text-anchor="end" fill="#f59e0b" font-size="10" font-weight="800">ACTIVE</text>
+      <text x="12" y="42" fill="#f8fafc" font-size="11" font-weight="700">First Contact &amp; Warfare</text>
+      <rect x="12" y="53" width="154" height="7" rx="3.5" fill="#1e293b"/>
+      <rect x="12" y="53" width="137" height="7" rx="3.5" fill="#f59e0b"/>
+      <text x="12" y="74" fill="#94a3b8" font-size="10.5">8/9 done</text>
+      <text x="166" y="74" text-anchor="end" fill="#e2e8f0" font-size="10.5" font-weight="700">89%</text>
+    </g>
+    <g transform="translate(412, 270)">
+      <rect width="178" height="84" rx="10" fill="#131926" stroke="#263147" stroke-width="1"/>
+      <text x="12" y="21" fill="#94a3b8" font-size="10.5" font-weight="700" letter-spacing="0.7">PHASE 2</text>
+      <text x="166" y="21" text-anchor="end" fill="#f59e0b" font-size="10" font-weight="800">ACTIVE</text>
+      <text x="12" y="42" fill="#f8fafc" font-size="11" font-weight="700">Commercial HUD &amp; UX</text>
+      <rect x="12" y="53" width="154" height="7" rx="3.5" fill="#1e293b"/>
+      <rect x="12" y="53" width="132" height="7" rx="3.5" fill="#f59e0b"/>
+      <text x="12" y="74" fill="#94a3b8" font-size="10.5">6/7 done</text>
+      <text x="166" y="74" text-anchor="end" fill="#e2e8f0" font-size="10.5" font-weight="700">86%</text>
+    </g>
+    <g transform="translate(602, 270)">
+      <rect width="178" height="84" rx="10" fill="#131926" stroke="#263147" stroke-width="1"/>
+      <text x="12" y="21" fill="#94a3b8" font-size="10.5" font-weight="700" letter-spacing="0.7">PHASE 3</text>
+      <text x="166" y="21" text-anchor="end" fill="#f59e0b" font-size="10" font-weight="800">ACTIVE</text>
+      <text x="12" y="42" fill="#f8fafc" font-size="11" font-weight="700">The Visual Leap</text>
+      <rect x="12" y="53" width="154" height="7" rx="3.5" fill="#1e293b"/>
+      <rect x="12" y="53" width="18" height="7" rx="3.5" fill="#f59e0b"/>
+      <text x="12" y="74" fill="#94a3b8" font-size="10.5">1/8 done</text>
+      <text x="166" y="74" text-anchor="end" fill="#e2e8f0" font-size="10.5" font-weight="700">12%</text>
+    </g>
+    <g transform="translate(792, 270)">
+      <rect width="178" height="84" rx="10" fill="#131926" stroke="#263147" stroke-width="1"/>
+      <text x="12" y="21" fill="#94a3b8" font-size="10.5" font-weight="700" letter-spacing="0.7">PHASE 4</text>
+      <text x="166" y="21" text-anchor="end" fill="#f59e0b" font-size="10" font-weight="800">ACTIVE</text>
+      <text x="12" y="42" fill="#f8fafc" font-size="11" font-weight="700">Living Armies (3D Art)</text>
+      <rect x="12" y="53" width="154" height="7" rx="3.5" fill="#1e293b"/>
+      <rect x="12" y="53" width="109" height="7" rx="3.5" fill="#f59e0b"/>
+      <text x="12" y="74" fill="#94a3b8" font-size="10.5">5/7 done</text>
+      <text x="166" y="74" text-anchor="end" fill="#e2e8f0" font-size="10.5" font-weight="700">71%</text>
+    </g>
+    <g transform="translate(32, 366)">
+      <rect width="178" height="84" rx="10" fill="#131926" stroke="#263147" stroke-width="1"/>
+      <text x="12" y="21" fill="#94a3b8" font-size="10.5" font-weight="700" letter-spacing="0.7">PHASE 5</text>
+      <text x="166" y="21" text-anchor="end" fill="#475569" font-size="10" font-weight="800">NEXT</text>
+      <text x="12" y="42" fill="#f8fafc" font-size="11" font-weight="700">The Great Playtest</text>
+      <rect x="12" y="53" width="154" height="7" rx="3.5" fill="#1e293b"/>
+      
+      <text x="12" y="74" fill="#94a3b8" font-size="10.5">0/6 done</text>
+      <text x="166" y="74" text-anchor="end" fill="#e2e8f0" font-size="10.5" font-weight="700">0%</text>
+    </g>
+    <g transform="translate(222, 366)">
+      <rect width="178" height="84" rx="10" fill="#131926" stroke="#263147" stroke-width="1"/>
+      <text x="12" y="21" fill="#94a3b8" font-size="10.5" font-weight="700" letter-spacing="0.7">PHASE 6</text>
+      <text x="166" y="21" text-anchor="end" fill="#475569" font-size="10" font-weight="800">NEXT</text>
+      <text x="12" y="42" fill="#f8fafc" font-size="11" font-weight="700">The Great Audit</text>
+      <rect x="12" y="53" width="154" height="7" rx="3.5" fill="#1e293b"/>
+      
+      <text x="12" y="74" fill="#94a3b8" font-size="10.5">0/5 done</text>
+      <text x="166" y="74" text-anchor="end" fill="#e2e8f0" font-size="10.5" font-weight="700">0%</text>
+    </g>
+    <g transform="translate(412, 366)">
+      <rect width="178" height="84" rx="10" fill="#131926" stroke="#263147" stroke-width="1"/>
+      <text x="12" y="21" fill="#94a3b8" font-size="10.5" font-weight="700" letter-spacing="0.7">PHASE 7</text>
+      <text x="166" y="21" text-anchor="end" fill="#f59e0b" font-size="10" font-weight="800">ACTIVE</text>
+      <text x="12" y="42" fill="#f8fafc" font-size="11" font-weight="700">VFX, Juice &amp; Sound</text>
+      <rect x="12" y="53" width="154" height="7" rx="3.5" fill="#1e293b"/>
+      <rect x="12" y="53" width="26" height="7" rx="3.5" fill="#f59e0b"/>
+      <text x="12" y="74" fill="#94a3b8" font-size="10.5">1/6 done</text>
+      <text x="166" y="74" text-anchor="end" fill="#e2e8f0" font-size="10.5" font-weight="700">17%</text>
+    </g>
+    <g transform="translate(602, 366)">
+      <rect width="178" height="84" rx="10" fill="#131926" stroke="#263147" stroke-width="1"/>
+      <text x="12" y="21" fill="#94a3b8" font-size="10.5" font-weight="700" letter-spacing="0.7">PHASE 8</text>
+      <text x="166" y="21" text-anchor="end" fill="#f59e0b" font-size="10" font-weight="800">ACTIVE</text>
+      <text x="12" y="42" fill="#f8fafc" font-size="11" font-weight="700">World Supremacy</text>
+      <rect x="12" y="53" width="154" height="7" rx="3.5" fill="#1e293b"/>
+      <rect x="12" y="53" width="50" height="7" rx="3.5" fill="#f59e0b"/>
+      <text x="12" y="74" fill="#94a3b8" font-size="10.5">2/6 done</text>
+      <text x="166" y="74" text-anchor="end" fill="#e2e8f0" font-size="10.5" font-weight="700">33%</text>
+    </g>
+    <g transform="translate(792, 366)">
+      <rect width="178" height="84" rx="10" fill="#131926" stroke="#263147" stroke-width="1"/>
+      <text x="12" y="21" fill="#94a3b8" font-size="10.5" font-weight="700" letter-spacing="0.7">PHASE 9</text>
+      <text x="166" y="21" text-anchor="end" fill="#475569" font-size="10" font-weight="800">NEXT</text>
+      <text x="12" y="42" fill="#f8fafc" font-size="11" font-weight="700">Third World, 2v2 &amp; Ship</text>
+      <rect x="12" y="53" width="154" height="7" rx="3.5" fill="#1e293b"/>
+      
+      <text x="12" y="74" fill="#94a3b8" font-size="10.5">0/6 done</text>
+      <text x="166" y="74" text-anchor="end" fill="#e2e8f0" font-size="10.5" font-weight="700">0%</text>
+    </g>
+
+  <text x="32" y="474" fill="#64748b" font-size="11">Auto-updated 2026-12-19 10:18:44 UTC</text>
+  <text x="968" y="474" text-anchor="end" fill="#fbbf24" font-size="11" font-weight="700">Live War Room: internazional.github.io/rts-war-room</text>
+</svg>
